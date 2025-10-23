@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Map – Express Your Emotions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header glass-card">
+    <h1 class="app-title">Mood Map</h1>
+    <div class="controls">
+      <button id="themeToggle" title="Toggle Day/Night">🌙</button>
+      <button id="exportBtn" title="Export as Image">💾</button>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="palette glass-card">
+      <h2>Mood Palette</h2>
+      <div id="emojiPalette" class="emoji-palette"></div>
+      <input type="color" id="colorPicker" value="#ff9ff3" title="Pick a color">
+    </section>
+
+    <canvas id="moodCanvas" width="800" height="600" class="glass-card" aria-label="Mood Canvas"></canvas>
+
+    <section class="actions glass-card">
+      <button id="undoBtn">↩️ Undo</button>
+      <button id="clearBtn">🧹 Clear</button>
+      <button id="randomMoodBtn">🎲 Random Moods</button>
+    </section>
+
+    <section class="stats glass-card">
+      <h2>🎯 Mood Stats</h2>
+      <div id="moodStats" class="mood-stats"></div>
+    </section>
+
+    <section class="quotes glass-card">
+      <h2>💬 Mood Quote</h2>
+      <p id="quoteText">Click an emoji to see a quote!</p>
+    </section>
+  </main>
+
+  <audio id="popSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_141b6b0216.mp3" preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
